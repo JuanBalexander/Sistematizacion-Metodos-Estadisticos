@@ -17,7 +17,7 @@
 | Universidad | Universidad Privada San Juan Bautista |
 | Carrera | Medicina Humana |
 | Curso | Métodos Estadísticos |
-| Estudiante | Juan Alexander |
+| Estudiante | Juan alexander |
 | Año académico | 2026 |
 | Plataforma | GitHub |
 | Lenguaje del script | R |
