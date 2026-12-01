@@ -17,7 +17,7 @@
 | Universidad | Universidad Privada San Juan Bautista |
 | Carrera | Medicina Humana |
 | Curso | Métodos Estadísticos |
-| Estudiante | 1) Juan Bautista 2) Gabriel Evanan | 
+| Estudiante | 1) Juan Bautista 2) Gabriel Evanan 3)    | 
 | Año académico | 2026 |
 | Plataforma | GitHub |
 | Lenguaje del script | R |
