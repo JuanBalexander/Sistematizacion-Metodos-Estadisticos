@@ -44,9 +44,7 @@ y trazabilidad del proceso de investigación.
 
 ##  Objetivo general
 
-Analizar las características clínicas, el tratamiento
-farmacológico y el tamizaje de osteoporosis según
-el grupo etario de los pacientes con artritis.
+
 
 ##  Objetivos específicos
 
